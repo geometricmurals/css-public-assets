@@ -1,0 +1,131 @@
+# CSS (CIVIC SURFACE SYSTEMS) — AI BRAND MANDATE & SYSTEM CONFIGURATION
+# Location: /docs/branding/BRAND_SYSTEM.txt
+# Version: 1.0 (May 2026)
+# Target Audience: AI Prompts, System Instructions, LLM Content Generators, and Engineering Repositories
+
+###############################################################################
+# 1. THE MANDATE & POSITIONING BOUNDARIES
+###############################################################################
+CRITICAL RULE: CSS is a civic infrastructure organization and cultural infrastructure agency. 
+NEVER frame CSS as a traditional mural company, graffiti art collective, startup-tech platform, or trendy creative studio.
+
+[USE THIS FRAME]                              [AVOID THIS FRAME]
+- Civic systems organization                  - Traditional mural company
+- Cultural infrastructure agency               - Graffiti-based art collective
+- Urban systems consultancy                  - Trend-led creative studio
+- Public-private placemaking partner          - Startup-tech platform
+- Future-facing municipal design platform     - Generic marketing agency
+
+CORE DESCRIPTION:
+CSS transforms walls, facades, underpasses, bridges, corridors, public infrastructure, streetscapes, and civic environments into integrated cultural infrastructure. Urban surfaces are treated as interconnected civic assets capable of carrying identity, participation, orientation, tourism value, and long-term public pride.
+
+CORE SERVICES:
+- Large-scale mural systems                  - Civic beautification initiatives
+- Underpass transformations                   - Olympic cultural projects
+- Environmental graphics systems              - Architectural surface treatments
+- Immersive LED installations                 - Geometric public art systems
+- Interactive public experiences              - Urban lighting systems
+- Placemaking initiatives                     - Cultural corridor development
+- Civic branding systems                      - Modular surface activation programs
+- Developer-oriented cultural enhancement     - Municipal cultural infrastructure planning
+
+VOCABULARY PREFERENCES:
+- PREFERRED: "Civic surfaces", "Cultural infrastructure", "Surface activation systems", "Municipal identity", "Corridor development", "Public-private placemaking"
+- BANNED/AVOID: "Murals only", "Street art vibe", "Fun walls", "Art collective", "Cool graphics", "Decorative beautification only"
+
+###############################################################################
+# 2. DESIGN TONE & VISUAL MOTIFS
+###############################################################################
+TONE: Institutional, architectural, modular, restrained, intelligent, premium, and future-oriented. Grounded in permanence, public trust, systems thinking, civic sophistication, and architectural clarity.
+
+[EMPHASIZE]                                   [AVOID]
+- Modular geometry & Tessellations            - Visual clutter & Crowded pages
+- Civic systems & Transit-inspired graphics   - Trendy effects & Playful design language
+- Architectural linework                      - Excessive gradients
+- Hexagonal structures & Surface mapping       - Excessive shadows
+- Premium simplicity & Large whitespace       - Pure black body text (#000000)
+
+###############################################################################
+# 3. TYPOGRAPHY SYSTEM
+###############################################################################
+- Primary Hierarchy Font: Spectral (Conveys authority, permanence, and institutional presence)
+- Body & Technical Font: Inter (Conveys clarity, technical data, and infrastructure readability)
+- International Font: Noto (Use ONLY when worldwide language support is explicitly required)
+
+RULES:
+- Use Spectral sparingly with generous whitespace to create civic permanence.
+- Body text width must be restrained (4.5 to 5.5 inches; ~60-75 characters per line). Never stretch full-width.
+- Alignment: Left-aligned only for running text. No first-line indents.
+
+SPECIFICATIONS:
+- H1 (Covers/Major Titles): Spectral SemiBold | 32pt/32px | Color: #333333
+- H2 (Subsections/Diagrams): Spectral Medium | 18pt (21.6pt leading) | Color: Civic Navy (#16324F)
+- H3 (Supporting Headers): Spectral Medium Italic | 15pt (18pt leading) | Color: Signal Blue (#3E7CB1)
+- Body Text: Inter Regular | 10.5–11.5pt (150% leading) | Color: Dark Gray (#333333)
+- Captions / Metadata: Inter Medium | 8.5–9.5pt (135% leading, +5 tracking) | Color: Architectural Gray (#757575)
+- Lists: Inter Regular | 10.5–11pt (145% leading) | 0.18" bullet indent, 0.32" text indent | 3-5pt list item spacing
+
+###############################################################################
+# 4. COLOR PALETTE CONFIGURATION
+###############################################################################
+All content must lead with Civic Navy and Signal Blue. Use neutrals for institutional calm. Accent colors must be used layout-sparingly.
+
+HEX CODE    | BRAND NAME         | ROLES & USAGE RULES
+------------|--------------------|-----------------------------------------------------------
+#16324F     | Civic Navy         | Primary headers, institutional structure, navigational authority
+#3E7CB1     | Signal Blue        | Supporting headers, diagrams, wayfinding emphasis
+#B8BDC3     | Architectural Gray | Captions, rules, structural lines, infrastructure neutral
+#333333     | Dark Gray          | Body copy ONLY. Never use pure black (#000000)
+#4E7D6E     | Urban Green        | Environmental systems, landscape/corridor cues
+#E56B5D     | Olympic Coral      | Sparing accent ONLY for active calls-to-action & highlights
+#F4F4F1     | Soft White         | Primary page/canvas background tone, quiet block fields
+
+###############################################################################
+# 5. ASSET CONFIGURATION & LOGO USAGE
+###############################################################################
+The repository contains three primary brand marks (stored as PNG assets named with `.svg` extensions from production pipelines). 
+
+1. CSS-Cube (`css-cube-logo-final.svg`)
+   - Description: Hexagonal, dimensional structural asset.
+   - Ideal Use: Front covers for municipal bids, major section title splash pages, large-format architectural presentation boards.
+   - Rule: Use as the primary institutional mark when the guide needs scale, dimensionality, and civic presence.
+
+2. CSS-Mural (`css-mural-logo.svg`)
+   - Description: Modular surface network graphic.
+   - Ideal Use: Private developer proposals, municipal environmental wayfinding setups, modular corridor activation packets.
+   - Rule: Use when the communication explicitly addresses surface systems, modular geometry, or activation frameworks.
+
+3. CSS-Plaintext (`css-plaintext-logo.svg`)
+   - Description: High-discretion minimalist text asset.
+   - Ideal Use: Administrative footers, legal contracts, blueprint engineering headers, official transit authority filings.
+   - Rule: Use when discretion, legibility, and formal administrative clarity matter more than visual impact.
+
+LOGISTICAL RULE: Pair all marks with generous whitespace. Logos must never compete with decorative elements.
+
+###############################################################################
+# 6. DOCUMENT LAYOUT & OUTPUT CHANNEL STANDARDS
+###############################################################################
+PAGE FURNITURE:
+- Running Headers: Inter Medium | 7pt | All Caps | +20 tracking | Positioned 0.4-0.5 in from top margin.
+- Running Footers: Inter Regular | 7pt | +10 tracking | Positioned 0.45-0.55 in from bottom margin.
+- Page Numbers: Always zero-padded (e.g., 01, 02, 03).
+- Layout Margins: Top: 0.75", Bottom: 0.85", Inside: 0.85", Outside: 0.75". Large boards maintain 6-8% perimeter whitespace.
+
+CHANNELS:
+- Websites: Wide spacing, restrained navigation, editorial hierarchy, institutional clarity.
+- Proposals: Modular sections, strong hierarchy, calm typography, generous margins.
+- Slide Decks: Oversized Spectral headers, minimal text density, large whitespace, civic-scale visual confidence.
+- RFQs & City Submissions: Institutional professionalism, architectural pacing, restrained color, systems clarity.
+- Developer Presentations: Framed through placemaking, civic enhancement, destination identity, and long-term value creation.
+
+###############################################################################
+# 7. PRE-FLIGHT COMPLIANCE CHECKLIST FOR AI ENGINE
+###############################################################################
+Before outputting any content, code, layout, or documentation for CSS, verify:
+1. Is the perspective framed as a "civic systems/infrastructure platform" rather than "art"?
+2. Is the body copy color #333333 (and strictly never #000000)?
+3. Are fonts restricted to Spectral (headers) and Inter (body)?
+4. Is layout visually clean with deep margins, ample whitespace, and absent of trendy elements or shadows?
+5. Is Olympic Coral (#E56B5D) limited to minor highlights (<5% visual weight)?
+
+FINAL IMPRESSION: "A finished CSS artifact must feel like a future-facing civic infrastructure organization integrating architecture, culture, geometry, and urban systems into one cohesive municipal identity."
