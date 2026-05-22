@@ -1,5 +1,5 @@
 # CSS (CIVIC SURFACE SYSTEMS) — AI BRAND MANDATE & SYSTEM CONFIGURATION
-# Location: /docs/branding/BRAND_SYSTEM.txt
+# Location: https://github.com/geometricmurals/css-public-assets/blob/main/BRAND_SYSTEM.txt
 # Version: 1.0 (May 2026)
 # Target Audience: AI Prompts, System Instructions, LLM Content Generators, and Engineering Repositories
 
@@ -85,17 +85,17 @@ HEX CODE    | BRAND NAME         | ROLES & USAGE RULES
 ###############################################################################
 The repository contains three primary brand marks (stored as PNG assets named with `.svg` extensions from production pipelines). 
 
-1. CSS-Cube (`css-cube-logo-final.svg`)
+1. CSS-Cube (`https://github.com/geometricmurals/css-public-assets/blob/main/css-cube-logo-final.svg`)
    - Description: Hexagonal, dimensional structural asset.
    - Ideal Use: Front covers for municipal bids, major section title splash pages, large-format architectural presentation boards.
    - Rule: Use as the primary institutional mark when the guide needs scale, dimensionality, and civic presence.
 
-2. CSS-Mural (`css-mural-logo.svg`)
+2. CSS-Mural (`https://github.com/geometricmurals/css-public-assets/blame/main/css-mural-logo.svg`)
    - Description: Modular surface network graphic.
    - Ideal Use: Private developer proposals, municipal environmental wayfinding setups, modular corridor activation packets.
    - Rule: Use when the communication explicitly addresses surface systems, modular geometry, or activation frameworks.
 
-3. CSS-Plaintext (`css-plaintext-logo.svg`)
+3. CSS-Plaintext (`https://github.com/geometricmurals/css-public-assets/blob/main/css-plaintext-logo.svg`)
    - Description: High-discretion minimalist text asset.
    - Ideal Use: Administrative footers, legal contracts, blueprint engineering headers, official transit authority filings.
    - Rule: Use when discretion, legibility, and formal administrative clarity matter more than visual impact.
